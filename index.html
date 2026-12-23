@@ -66,22 +66,26 @@
             <ul>
               <li>Designed and built the company's first product that works for new customers
                 without custom builds</li>
-              <li>Technical lead on customer sales calls. Ran pilots from start to end and handled
-                customer communication during them</li>
-              <li>Built outbound calling end to end and scaled it from 5 to 50 simultaneous calls,
-                based on demand and the optimal calling schedule</li>
-              <li>Raised license plate capture from about 60% to 93% by building an eval set from real
-                calls, switching STT provider based on it, and adding spelling-alphabet readback
-                and retries</li>
-              <li>Built context management for a node-based voice agent to cut latency and keep the
-                call feeling like one conversation. Scrapped it and the parallel LLM/TTS tests once
-                newer models could hold the full context</li>
+              <li>Technical lead on customer sales calls and pilots. Work full stack from there to
+                production</li>
+              <li>Built scalable infrastructure for outbound AI calls. It scales with call volume and
+                went from 5 to 50 simultaneous calls</li>
+              <li>Built agent handoff for live calls: the AI passes the call to a task-specific agent
+                without the caller noticing</li>
+              <li>Helped design a low-latency RAG with pgvector and rare-word search. Results are ready
+                in about 300 ms, before the caller's turn ends</li>
+              <li>Raised licence plate capture from about 60% to 93% with an eval set from real
+                calls, a new STT provider and spelling-alphabet readback</li>
+              <li>With no booking API, had an LLM generate a client from the web form's traffic.
+                The demo won the pilot and led to an official CAB Plan integration</li>
               <li>Set up the team's agentic coding workflow with shared skills, project rules, hooks
-                and an AI review step that checks changes against the rules</li>
+                and an AI review step</li>
             </ul>
             <ul class="tech-tags" aria-label="Technologies">
               <li>Python</li>
               <li>Pipecat</li>
+              <li>RAG</li>
+              <li>pgvector</li>
               <li>TypeScript</li>
               <li>React</li>
               <li>Next.js</li>
